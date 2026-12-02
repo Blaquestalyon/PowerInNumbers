@@ -2,7 +2,7 @@
 title: "The mystery-box subscription"
 year: "2009"
 yearSort: 2009
-order: 4
+order: 5
 pinImplementation: "First mystery / surprise gift-box subscription using liquidator products at below-wholesale prices, with brands using the service as a marketing channel. Pilot in Thomaston, GA, expanding through Atlanta-metro."
 mainstreamEmergence: "Birchbox launched September 2010, igniting the modern beauty subscription category. Broader mystery-box subscription category emerged 2011-2014."
 evidence: "Internal pilot documentation. Distinct innovation: surprise format with brand-as-marketing channel — not just sample distribution."

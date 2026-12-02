@@ -2,7 +2,7 @@
 title: "Equity Guardians — commission-funded homeowner advocacy"
 year: "2023"
 yearSort: 2023
-order: 7
+order: 8
 pinImplementation: "Equity Guardians launched as a firm-built advocacy venture organising homeowners as a collective financial demographic — pairing legal foreclosure protection with negotiated group-rate savings under a membership that costs the buyer nothing, funded from the buyer's Realtor's commission. Operating across all fifty U.S. states with a network of one hundred lawyers nationwide. Earliest verifiable content date: November 15, 2023."
 mainstreamEmergence: "The National Association of Realtors reached a settlement on March 15, 2024, resolving antitrust litigation over buyer-agent compensation. Practice changes took effect August 17, 2024: buyer-agent commission removed from MLS advertising, buyers required to sign written representation agreements, and sellers no longer obligated to offer buyer-agent compensation. Commission-funded buyer services became an explicit, transaction-by-transaction negotiation. Simultaneously, U.S. foreclosure filings reached nearly 119,000 in Q1 2026 — a 26% increase over Q1 2025 (ATTOM). The industry is now structuring around conditions the Equity Guardians model was built to address."
 evidence: "Live venture at equityguardians.com, operating across all fifty U.S. states. Earliest verifiable content date November 15, 2023 — the property's earliest audit-defensible publication marker. NAR settlement: March 15, 2024. NAR practice changes effective: August 17, 2024. ATTOM Q1 2026 foreclosure data. See full case study at /case-studies/equity-guardians/."
