@@ -2,7 +2,7 @@
 title: "The Foundation — community-owned venue"
 year: "2017-18"
 yearSort: 2017
-order: 6
+order: 7
 pinImplementation: "The Foundation (El Paso, TX flagship). 100% community-owned venue: 50% artist-celebrity collective + 50% public via lifetime seat-ownership rights with per-event resale. V.I.P. member-controlled access. Serialized fractional tokens (EP-FLAG-999, 0001 Foundation Coin). Operated through 9th Ward Production and Promotions Company, LLC, with the project funded through S4TF, LTD."
 mainstreamEmergence: "Venu Holding Corporation (NYSE: VENU) IPO'd in 2024; June 2025 launched Reg A+ Preferred Offering bringing fractional fan-investor ownership to public capital markets. PIN's earlier model was structurally more comprehensive — community ownership across artists AND public, not just high-end investors."
 evidence: "Five Texas First Bank verification letters, signed by Banking Center Manager / AVP Billie Jean Higginbotham, document $2,065,367.96 in deposits to S4TF, LTD between March 2013 and 29 June 2018, with average annual deposits of $386,638.56. The Foundation Project Prezi (45-page architectural deck, 2017–2018), the Foundation Coin scan (EP-FLAG-999, 0001), and the S4TF revenue chart are reproduced below as primary-source artifacts. The headquarters property — 100 Carnarvon Drive, Houston — is independently documented six years earlier in Go Local Magazine, Volume I, Edition 2 (April 2011), where it is named in print as 'the official headquarters of Power In Numbers Economic Development Initiative.'"

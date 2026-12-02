@@ -2,7 +2,7 @@
 title: "iMused — artist-protection compliance architecture for AI music"
 year: "2025"
 yearSort: 2025
-order: 8
+order: 9
 pinImplementation: "iMused.ai, developed by 144K Collective and 9th Ward Production and Promotions Company — both PIN firm-built ventures — launched in beta approximately May 2025, with public launch August 28, 2025. The platform established a compliance architecture for AI music generation: guaranteed 10–20% auditable royalty splits to source artists, mandatory PRO registration on commercial releases, public attribution via verifiable ledger, and Musical DNA Technology™ analyzing an artist's creative fingerprint across 12+ dimensions. Built to be compliant by design — not as a response to litigation, but as the founding architecture."
 mainstreamEmergence: "The Recording Industry Association of America filed suit against Suno and Udio in June 2024 — while PIN's compliant platform was in development. Suno settled with major labels in July 2025; Udio settled shortly after. The broader industry — labels, platforms, and regulators — spent 2024–2026 attempting to construct retroactively the artist-protection frameworks that iMused built into its foundation. No comparable compliance-first AI music platform existed at public launch."
 evidence: "Press release: 'iMused.ai Launches as the First Ethical AI Music Platform' — PR Newswire, August 28, 2025. RIAA v. Suno (filed June 2024). RIAA v. Udio (filed June 2024). Suno settlement with major labels, July 2025. Live platform: imused.ai. See full case study at /case-studies/imused/."

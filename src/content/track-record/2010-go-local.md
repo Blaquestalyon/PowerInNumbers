@@ -2,7 +2,7 @@
 title: "The Go Local Movement and Go Local Magazine"
 year: "2010-11"
 yearSort: 2010
-order: 5
+order: 6
 pinImplementation: "Go Local Movement launched in Houston, Texas, with Go Local Magazine — a periodical built CROWD POWERED. Local entrepreneurs were the contributors, advertisers, and editorial subjects. Edition 1 (February 2011) names Power In Numbers explicitly and traces its origin from Mary Leamons's Go Local Advertising company through Khalif Ibere and Kwa Ko-A-Lah to Jay Davis."
 mainstreamEmergence: "Mainstream \"Buy Local\" / \"Shop Local\" scaled post-2015. Hyperlocal-media platforms — including The International Telegraph — emerged from 2018 onward."
 evidence: "Go Local Magazine, Volume I, Editions 1 and 2 (February and April 2011) — embedded below in full as a single 64-page primary-source PDF. Editor-in-Chief and Publisher: Jay Davis. Power In Numbers Flagship Company. The masthead lists named editorial roles, contributor email addresses on the power-in-numbers.net domain, and an article (\"What is 'Power In Numbers'?\", Edition 1) that names the methodology and recounts its origin verbatim."
