@@ -3,7 +3,7 @@ title: "CROWD POWERED, the methodology"
 year: "2003"
 yearSort: 2003
 order: 2
-pinImplementation: "CROWD POWERED methodology developed and taught: a sustainable, virtuous-cycle generalization of crowdfunding for any business in any industry — not extractive."
+pinImplementation: "CROWD POWERED methodology developed and taught: a sustainable, virtuous-cycle discipline for any business in any industry, of which crowdfunding is one derivative — not extractive."
 mainstreamEmergence: "ArtistShare (2003) launched the same year for artists only. Indiegogo (2008) and Kickstarter (2009) brought general-purpose rewards crowdfunding to the mainstream — five and six years later."
 evidence: "University of Houston Bauer College / Wolff Center vetting (2005). Montalbano endorsement: \"THE most powerful TRUE Economic Stimulus Program ever seen.\""
 foilCompany: "Indiegogo · Kickstarter"
@@ -17,7 +17,7 @@ The 2003 development of CROWD POWERED is the methodological centerpiece of the P
 
 ## What CROWD POWERED is
 
-CROWD POWERED is a twelve-step framework for participatory venture economics. Read end to end, it is a generalisation of crowdfunding from the narrow, rewards-only, single-campaign model that the consumer internet would later popularise into a sustainable, virtuous-cycle model that any business in any industry can run continuously. The framework treats the crowd not as a one-time funding source to be activated for a launch and then discarded, but as a permanent constituency that supplies capital, labour, distribution, demand, and governance in interlocking proportions over the life of the business.
+CROWD POWERED is a twelve-step framework for participatory venture economics. Crowdfunding is a derivative of it, not its source: the first step is to crowd-source everything, not only funding. That step starts out as an objective, and as the venture works through the cycle and iterates, the cycle feeds into itself until it is, in fact, a reality. It is a sustainable, virtuous-cycle model that any business in any industry can run continuously, where the narrow, rewards-only, single-campaign model that the consumer internet would later popularise runs once. The framework treats the crowd not as a one-time funding source to be activated for a launch and then discarded, but as a permanent constituency that supplies capital, labour, distribution, demand, and governance in interlocking proportions over the life of the business.
 
 Two structural features distinguish CROWD POWERED from the rewards-crowdfunding model that emerged five to six years later in the mainstream. First, the framework refuses single-principal risk: capital, decision rights, and downside exposure are distributed across the participating crowd by design, not concentrated in a founder, a celebrity, or a sponsor. Second, the framework requires that ninety percent of revenue be reinvested back into the business and its constituents rather than extracted as private gain. These are not preferences. They are the conditions under which the cycle is virtuous; remove either and the model collapses into something narrower and extractive — which, for the purposes of this timeline, is what happened five years later when the mainstream picked up the surface of the idea without the discipline that made it sustainable.
 
@@ -75,7 +75,7 @@ The twelfth step is the redistribution step, and it is the step that makes the c
 
 ## How the steps reinforce each other
 
-The twelve steps are not a checklist. They form a reinforcing cycle, organised into four clusters that do distinct work:
+The twelve steps are not a checklist, and they are not done in order: the different elements present themselves organically as the system is worked. They form a reinforcing cycle, organised into four clusters that do distinct work:
 
 **Resource Optimization (C-R-O)** — *Crowd Source Everything Possible · Realize Value Via Volume · Optimize Already-Spent Money.* Together these three steps determine how the venture acquires and uses resources. They set the cost base.
 
@@ -93,7 +93,7 @@ ArtistShare launched in 2003 — the same year — and is the closest contempora
 
 Indiegogo (2008) and Kickstarter (2009) brought general-purpose rewards crowdfunding to the consumer internet five and six years later. Their contribution to the public record is substantial; the foil claim here is not that they did something trivial. It is structural. Both platforms treat the crowd as a transient audience to be assembled around a single campaign and then dispersed. Both compress the participation into a pre-purchase or a tip. Both leave the underlying ownership and reinvestment architecture of the business untouched. The CROWD POWERED twelve-step framework, as developed and taught in 2003, was already specifying the participation architecture itself — not merely a campaign mechanic that bolted onto a conventional company.
 
-That is the years-ahead claim. It is not that the 2003 work invented crowdfunding. It is that the 2003 work generalised crowdfunding into a methodology for running businesses sustainably, which the platforms that scaled five to six years later did not.
+That is the years-ahead claim. It is not that the 2003 work invented crowdfunding. It is that the 2003 work was already a methodology for running businesses sustainably, with crowdfunding as only one of its derivatives. The platforms that scaled five to six years later ran only that derivative.
 
 ## How the framework is vetted in the public record
 
