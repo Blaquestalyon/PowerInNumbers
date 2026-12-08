@@ -50,7 +50,7 @@ const slugOf = (id: string) => id.replace(/\.md$/, '').replace(/^.*\//, '');
 // Article schema for library entries. Allows Google / LLMs to recognise
 // each entry as a publication with author, publisher, and dateline.
 const entrySlug = entry.id.replace(/\.md$/, '');
-const entryUrl = `https://power-in-numbers.net/library/${entrySlug}/`;
+const entryUrl = `https://www.power-in-numbers.net/library/${entrySlug}/`;
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -63,7 +63,7 @@ const articleSchema = {
     '@type': 'Person',
     name,
   })),
-  publisher: { '@id': 'https://power-in-numbers.net/#organization' },
+  publisher: { '@id': 'https://www.power-in-numbers.net/#organization' },
   inLanguage: 'en-US',
   isAccessibleForFree: true,
   ...(entry.data.tags ? { keywords: (entry.data.tags as string[]).join(', ') } : {}),

@@ -28,7 +28,7 @@ const slug = entry.id.replace(/\.md$/, '');
 // CreativeWork schema for case studies. We model each case study as a
 // CreativeWork (rather than Article) because they are engagement records,
 // not press essays. Includes principal subject when frontmatter supplies it.
-const caseUrl = `https://power-in-numbers.net/case-studies/${slug}/`;
+const caseUrl = `https://www.power-in-numbers.net/case-studies/${slug}/`;
 const caseSchema: Record<string, unknown> = {
   '@context': 'https://schema.org',
   '@type': 'CreativeWork',
@@ -36,7 +36,7 @@ const caseSchema: Record<string, unknown> = {
   name: (entry.data as any).title ?? slug,
   url: caseUrl,
   about: (entry.data as any).summary ?? (entry.data as any).description ?? undefined,
-  publisher: { '@id': 'https://power-in-numbers.net/#organization' },
+  publisher: { '@id': 'https://www.power-in-numbers.net/#organization' },
   inLanguage: 'en-US',
   ...((entry.data as any).publishedAt
     ? { datePublished: new Date((entry.data as any).publishedAt).toISOString() }
