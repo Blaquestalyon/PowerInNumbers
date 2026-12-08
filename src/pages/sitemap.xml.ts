@@ -7,7 +7,7 @@ import { getCollection } from 'astro:content';
 
 export const prerender = true;
 
-const SITE = 'https://power-in-numbers.net';
+const SITE = 'https://www.power-in-numbers.net';
 
 // Static routes (no slug). Listed explicitly so we control priority + lastmod.
 const STATIC_ROUTES: { path: string; priority: string; changefreq: string }[] = [
