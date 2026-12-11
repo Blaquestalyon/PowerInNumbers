@@ -8,6 +8,11 @@ mainstreamEmergence: "\"Employee advocacy\" emerged as a recognized marketing ca
 evidence: "Internal documentation. The model ran as BlackCat Solutions, founded by Jay Davis in 1996 and run with Maria Flores, CFO of Power In Numbers since November 2001. Power In Numbers itself began that year as an initiative inside Get Informed International, LLC. The model appears on the public record in October 2004 as Payroll Recovery, one of the Power In Numbers Business Network's listed solutions, and a capture of power-in-numbers.net from October 2007 names BlackCat Solutions as the senior partner managing the Power In Numbers program."
 artifacts:
   - kind: link
+    label: "WRICO, Inc.: Black Cat Solutions among its companies"
+    src: "https://web.archive.org/web/20081021175635/http://www.ihavemadeit.com/index_sub.html"
+    dated: "Oct 21, 2008"
+    caption: "WRICO, Inc., in business since 1994 by its own account, lists Black Cat Solutions among the companies it funded or managed, alongside Power In Numbers and Get Informed University."
+  - kind: link
     label: "Payroll Recovery on the PIN Business Network"
     src: "https://web.archive.org/web/20041009144254/http://www.get-informed.net/business_solutions.htm"
     dated: "Oct 9, 2004"
@@ -32,7 +37,7 @@ The model was taught through **BlackCat Solutions**, which Jay Davis started in 
 
 BlackCat was the program the two of them ran together. BlackCat worked directly with businesses, showing them how to share employee discounts so the workforce became the marketing channel: cheaper than advertising, and it made each employee worth more to the business.
 
-BlackCat operated as a Power In Numbers initiative. The October 2007 Power In Numbers homepage names BlackCat Solutions as the senior partner in the Power In Numbers general partnership and the manager of the program. Its footer reads "Copyright 1996-2007," which carries BlackCat's 1996 start into the archived record. That page is the earliest archived record of BlackCat so far. It shows who ran the program. The 2001 start date rests on internal documentation and on the dates Maria Flores lists for her own roles at Get Informed and Power In Numbers.
+BlackCat operated as a Power In Numbers initiative. The October 2007 Power In Numbers homepage names BlackCat Solutions as the senior partner in the Power In Numbers general partnership and the manager of the program. Its footer reads "Copyright 1996-2007," which carries BlackCat's 1996 start into the archived record. That page is the earliest archived record of BlackCat so far. It shows who ran the program. A year later, the website of WRICO, Inc., Jay Davis's economic development company, listed Black Cat Solutions among the companies WRICO funded or managed. The 2001 start date rests on internal documentation and on the dates Maria Flores lists for her own roles at Get Informed and Power In Numbers.
 
 ## On the public record by 2004
 

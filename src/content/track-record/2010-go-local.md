@@ -37,6 +37,11 @@ artifacts:
     src: "https://web.archive.org/web/20071012122058/http://www.power-in-numbers.net/"
     dated: "Oct 12, 2007"
     caption: "The strategy behind the show: \"Strengthening Communities Through Cooperation.\" More than 600 manufacturers, distributors and service providers working to raise the profits of locally owned businesses and the buying power of their customers."
+  - kind: link
+    label: "WRICO, Inc.: the companies it funded or managed"
+    src: "https://web.archive.org/web/20081021175635/http://www.ihavemadeit.com/index_sub.html"
+    dated: "Oct 21, 2008"
+    caption: "WRICO, Inc., Jay Davis's economic development company, lists Run, Sam...Run! among the companies it funded or managed, alongside Power In Numbers, Black Cat Solutions and WBKZ 880-AM (Z-88)."
   - kind: pdf
     label: "Go Local Magazine — Volume I, Editions 1 and 2"
     src: "/artifacts/go-local/go-local-magazine-vol-1-eds-1-and-2.pdf"
@@ -54,7 +59,7 @@ Three years later the model went on the radio. It aired in Atlanta on September 
 
 Every episode carried a **Business of the Week**. Kirbie Speights, the show's field correspondent, found locally owned businesses and the show put them on the air: a bookstore in San Francisco, a hair salon and day spa in Martinez, Georgia, a restaurant, a florist on Piedmont Road in Atlanta. The homepage gave the week's business top billing, with its address and phone number. In one early episode the host polled his own team on where they shopped, and found only one of them using a locally owned business. That was the problem the show existed to fix: where people spend decides which economy grows.
 
-The show was the public face of a strategy. The Power In Numbers homepage from October 2007 lays it out as the **Small Business Empowerment Project**: more than 600 manufacturers, distributors and service providers, some of them Fortune 500 firms, organized to raise the profits of locally owned businesses and the buying power of the people who shop there. The page's slogan was "Strengthening Communities Through Cooperation." Its stated goal was "Big Box Bankruptcy."
+The show was one of several companies WRICO, Inc., Jay Davis's economic development company, funded or managed; WRICO's own 2008 site lists it beside Power In Numbers and Black Cat Solutions. It was also the public face of a strategy. The Power In Numbers homepage from October 2007 lays it out as the **Small Business Empowerment Project**: more than 600 manufacturers, distributors and service providers, some of them Fortune 500 firms, organized to raise the profits of locally owned businesses and the buying power of the people who shop there. The page's slogan was "Strengthening Communities Through Cooperation." Its stated goal was "Big Box Bankruptcy."
 
 In 2010, American Express launched Small Business Saturday on the same premise: a day for shopping local, set against the big-box rush of Black Friday. The same year, Power In Numbers took the idea to Houston as the Go Local Movement, and in 2011 gave it a print edition.
 
@@ -74,7 +79,7 @@ Edition 1 puts the methodology in print twice.
 
 The first is a feature titled *"What is 'Power In Numbers'? Introducing the Most Powerful Initiative…EVER."* It describes the Power In Numbers Economic Development Initiative as built on principles "developed over the past 17 years," which places their roots in the mid-1990s, and grounded in the principle of Unity. It also states the magazine's purpose plainly: to promote spending at locally owned businesses instead of national chains, and to show readers why that pays.
 
-The second is the cover story on Mary Leamons, written by Jay Davis. It records the order of events in his own words. He met Leamons at a training seminar he was giving on competition versus collaboration. She was already a Flagship Member of the initiative. Over three meetings the two of them developed the Go Local Movement and the concept of Go Local Magazine. He then took her business model to his colleague Khalif Ibere, whose assessment of it the article quotes. The people around the magazine came into the initiative through Jay Davis, not the other way round. His bio on the same page lists him as CEO of Transformation, LLP, Power In Numbers, Power In Numbers Flagship Company and WRICO, Inc.
+The second is the cover story on Mary Leamons, written by Jay Davis. It records the order of events in his own words. He met Leamons at a training seminar he was giving on competition versus collaboration. She was already a Flagship Member of the initiative. Over three meetings the two of them developed the Go Local Movement and the concept of Go Local Magazine. He then took her business model to his colleague Khalif Ibere, whose assessment of it the article quotes. His bio on the same page lists him as CEO of Transformation, LLP, Power In Numbers, Power In Numbers Flagship Company and WRICO, Inc.
 
 These are dated, in-print accounts of the methodology at work, seven years before the hyperlocal-media category this entry uses as its foil. The fact that the methodology appears in a working magazine, not a manifesto or a deck, is itself part of the evidence: the pattern was already operating.
 
