@@ -5,7 +5,7 @@ yearSort: 2001
 order: 1
 pinImplementation: "Employee-as-marketing model via shared employee discounts. Optimal value extraction from existing resources — turning the workforce into the marketing channel."
 mainstreamEmergence: "\"Employee advocacy\" emerged as a recognized marketing category around 2014, with platforms like Bambu, GaggleAMP, Sociabble, and Smarp."
-evidence: "Internal documentation. The model ran as BlackCat Solutions, the Power In Numbers program co-owned by Jay Davis and Maria Flores. A Web Archive capture of power-in-numbers.net from October 2007 names BlackCat Solutions as the senior partner managing the Power In Numbers program."
+evidence: "Internal documentation. The model ran as BlackCat Solutions, the Power In Numbers program co-owned by Jay Davis and Maria Flores, CFO of Power In Numbers since November 2001. Power In Numbers itself began that year as an initiative inside Get Informed International, LLC. A Web Archive capture of power-in-numbers.net from October 2007 names BlackCat Solutions as the senior partner managing the Power In Numbers program."
 artifacts:
   - kind: link
     label: "BlackCat Solutions on the Power In Numbers homepage"
@@ -23,9 +23,11 @@ The 2001 entry sits at the head of the timeline because it is the earliest dated
 
 ## Who ran it
 
-The model was taught through **BlackCat Solutions**, the program Jay Davis and Maria Flores ran together. Maria has been Jay's partner in Power In Numbers since 2001. BlackCat worked directly with businesses, showing them how to share employee discounts so the workforce became the marketing channel: cheaper than advertising, and it made each employee worth more to the business.
+Power In Numbers didn't start as its own company. In 2001 it was an initiative inside **Get Informed International, LLC**, and it became a separate business once it picked up a following of its own. Maria Flores was CFO of Get Informed from 2001 to 2005, and has been CFO of Power In Numbers since November 2001.
 
-BlackCat operated as a Power In Numbers initiative. The October 2007 Power In Numbers homepage names BlackCat Solutions as the senior partner in the Power In Numbers general partnership and the manager of the program. That page is the earliest public record of BlackCat so far. It shows who ran the program, not the 2001 date, which still rests on internal documentation.
+The model was taught through **BlackCat Solutions**, the program Jay Davis and Maria Flores ran together. BlackCat worked directly with businesses, showing them how to share employee discounts so the workforce became the marketing channel: cheaper than advertising, and it made each employee worth more to the business.
+
+BlackCat operated as a Power In Numbers initiative. The October 2007 Power In Numbers homepage names BlackCat Solutions as the senior partner in the Power In Numbers general partnership and the manager of the program. That page is the earliest archived record of BlackCat so far. It shows who ran the program. The 2001 start date rests on internal documentation and on the dates Maria Flores lists for her own roles at Get Informed and Power In Numbers.
 
 ## What the implementation was
 
