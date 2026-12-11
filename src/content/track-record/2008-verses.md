@@ -56,4 +56,4 @@ The Z88online continuation after the radio station fire is its own structural po
 
 ## What the embedded artifact lets a reader verify directly
 
-A reader does not have to take the format claim on trust. The three clips below were pulled from a single broadcast and are presented in their original aired order. Clip 1, at 2:24, names the show on air. Clips 2 and 3 continue the round structure song-for-song. The recording is the artifact; the format Verzuz adopted twelve years later is visible in the recording itself.
+A reader does not have to take the format claim on trust. The three clips in the evidence section above were pulled from a single broadcast and are presented in their original aired order. Clip 1, at 2:24, names the show on air. Clips 2 and 3 continue the round structure song-for-song. The recording is the artifact; the format Verzuz adopted twelve years later is visible in the recording itself.

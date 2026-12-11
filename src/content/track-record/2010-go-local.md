@@ -101,7 +101,7 @@ The hyperlocal-media wave that culminated in The International Telegraph (founde
 
 ## What the embedded artifact lets a reader verify directly
 
-Below this section, the full 64-page reproduction is embedded. A reader can confirm, without leaving this page:
+The full 64-page reproduction is embedded in the evidence section above. A reader can confirm, without leaving this page:
 
 1. The Editor's Note and masthead naming Jay Davis as Editor-in-Chief and Publisher (Ed. 1).
 2. Contributor email addresses on the `power-in-numbers.net` domain.
