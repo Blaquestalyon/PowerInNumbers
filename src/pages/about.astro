@@ -178,6 +178,16 @@ const commitments = [
           and Houston, Texas, with closings in New York, New Jersey,
           Pennsylvania, South Carolina and Florida.
         </p>
+        <blockquote class="lineage__quote">
+          <p>
+            &ldquo;Jay developed an innovative program designed to help
+            low-income families meet underwriting guidelines for homeownership,
+            a game-changing initiative that was successfully implemented in
+            partnership with the State of Georgia&rsquo;s Department of Human
+            Resources.&rdquo;
+          </p>
+          <cite>LaToya Collins-Jones, who worked on the program with the firm; former Fortune 50 VP</cite>
+        </blockquote>
       </div>
       <aside class="lineage__aside">
         <p class="lineage__t">Selected dates</p>
@@ -325,7 +335,25 @@ const commitments = [
     color: var(--ink);
     margin: 0 0 18px;
   }
-  .lineage__copy p:first-child::first-letter {
+  .lineage__quote {
+    border-left: 2px solid var(--oxblood);
+    padding: 4px 0 4px 24px;
+    margin: 8px 0 24px;
+  }
+  .lineage__quote p {
+    font-family: var(--font-display);
+    font-style: italic;
+    font-size: 19px;
+    line-height: 1.5;
+    margin: 0 0 8px;
+  }
+  .lineage__quote cite {
+    font-style: normal;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+    color: var(--ink-soft, var(--ink));
+  }
+  .lineage__copy > p:first-child::first-letter {
     font-family: var(--font-display);
     font-size: 3.4em;
     float: left;
