@@ -40,7 +40,7 @@ const commitments = [
   },
   {
     t: 'A track record that reads as evidence.',
-    b: 'The firm\'s history is documented as a six-pattern timeline at /track-record, beginning with a 2001 employee-advocacy programme and reaching 2026 with the Market Entry Intelligence Decision Protocol Stage-3 report at the Nexten Summit Accra. Each entry pairs the firm\'s earlier implementation with the mainstream emergence that followed, and where possible, with a primary-source artefact.',
+    b: 'The firm\'s history is documented as a nine-entry timeline at /track-record, beginning with a 2001 employee-advocacy programme and reaching 2026 with the Market Entry Intelligence Decision Protocol Stage-3 report at the Nexten Summit Accra. Each entry pairs the firm\'s earlier implementation with the mainstream emergence that followed, and where possible, with a primary-source artefact.',
   },
   {
     t: 'Firm-built ventures held to the same standard.',
@@ -153,6 +153,19 @@ const commitments = [
           the firm produces against — has been delivered continuously since.
         </p>
         <p>
+          The brands have changed over the years. The operator and the doctrine
+          haven't. Jay Davis started BlackCat Solutions in 1996. In 2001 he and
+          Maria Flores founded Get Informed International, LLC, which by 2003
+          was operating from Augusta, Georgia, and Power In Numbers began as an
+          initiative inside it. By 2004 the Get Informed website carried the
+          Power In Numbers Business Network. In 2007 the same model ran as the
+          Small Business Empowerment Project and the <em>Run, Sam. Run!</em>
+          radio show, in 2008 as GoogleMe!, and in 2010 and 2011 as the Go
+          Local movement and <em>Go Local Magazine</em>. Different partners,
+          markets and audiences; one methodology. Each step is dated in the
+          public web archive, linked in the dates alongside.
+        </p>
+        <p>
           The firm's public throughline runs through Dr. Janelle Thompson,
           profiled in the firm's <em>Go Local Magazine</em> Edition 1 in
           February 2011 as the CEO of Epiphany Wellness, returning in 2026 as
@@ -173,7 +186,8 @@ const commitments = [
           with the State of Georgia's Department of Human Resources,
           Transformation helped families meet mortgage underwriting standards
           and put their Section 8 rental vouchers toward a mortgage instead of
-          rent. By the firm's own count, about 200 families closed on homes
+          rent. Get Informed's own website described the program by name in
+          early 2004. By the firm's own count, about 200 families closed on homes
           before the program wound down in 2011, mostly in Augusta, Georgia
           and Houston, Texas, with closings in New York, New Jersey,
           Pennsylvania, South Carolina and Florida.
@@ -192,15 +206,19 @@ const commitments = [
       <aside class="lineage__aside">
         <p class="lineage__t">Selected dates</p>
         <ul class="lineage__list">
-          <li><span>2001</span> Firm founded; employee-advocacy programme.</li>
-          <li><span>2001–11</span> Transformation LLP; about 200 families into homes.</li>
-          <li><span>2003</span> CROWD POWERED named publicly.</li>
-          <li><span>2008</span> VerSes — proto social-token implementation.</li>
-          <li><span>2010</span> Go Local Magazine — flagship issue.</li>
-          <li><span>2011</span> Dr. Thompson, Edition 1 profile.</li>
-          <li><span>2023</span> Equity Guardians established.</li>
-          <li><span>2025</span> 144K Collective; iMused platform launch.</li>
-          <li><span>2026</span> Market Entry Protocol Stage-3 · Nexten Summit Accra.</li>
+          <li><span>1996</span><div>BlackCat Solutions founded.</div></li>
+          <li><span>2001</span><div>Get Informed International founded with Maria Flores; Power In Numbers begins inside it.</div></li>
+          <li><span>2001–11</span><div>Transformation; about 200 families into homes. <a class="lineage__src" href="https://web.archive.org/web/20040212132817/http://www.get-informed.net/transformation.htm" target="_blank" rel="noopener">2004 archive</a></div></li>
+          <li><span>2003</span><div>CROWD POWERED named publicly.</div></li>
+          <li><span>2004</span><div>Power In Numbers Business Network on the record. <a class="lineage__src" href="https://web.archive.org/web/20041009144254/http://www.get-informed.net/business_solutions.htm" target="_blank" rel="noopener">2004 archive</a></div></li>
+          <li><span>2007</span><div>Small Business Empowerment Project; <em>Run, Sam. Run!</em> on air. <a class="lineage__src" href="https://web.archive.org/web/20071024142132/http://www.runsamrun.com/" target="_blank" rel="noopener">2007 archive</a></div></li>
+          <li><span>2008</span><div>VerSes — proto social-token implementation.</div></li>
+          <li><span>2008</span><div>GoogleMe! launched. <a class="lineage__src" href="https://web.archive.org/web/20080919020406/http://www.aboutmeonline.com/" target="_blank" rel="noopener">2008 archive</a></div></li>
+          <li><span>2010–11</span><div>Go Local movement and <em>Go Local Magazine</em>.</div></li>
+          <li><span>2011</span><div>Dr. Thompson, Edition 1 profile.</div></li>
+          <li><span>2023</span><div>Equity Guardians established.</div></li>
+          <li><span>2025</span><div>144K Collective; iMused platform launch.</div></li>
+          <li><span>2026</span><div>Market Entry Protocol Stage-3 · Nexten Summit Accra.</div></li>
         </ul>
       </aside>
     </div>
@@ -218,7 +236,7 @@ const commitments = [
         <a class="cta__card" href="/track-record/">
           <p class="cta__eyebrow">Pillar 02</p>
           <p class="cta__t">Track record</p>
-          <p class="cta__b">A six-pattern timeline of what the firm built before the field caught up.</p>
+          <p class="cta__b">A nine-entry timeline of what the firm built before the field caught up.</p>
         </a>
         <a class="cta__card" href="/case-studies/">
           <p class="cta__eyebrow">Pillar 03</p>
@@ -395,6 +413,14 @@ const commitments = [
     padding-top: 8px;
   }
   .lineage__list li:first-child { border-top: 0; padding-top: 0; }
+  .lineage__src {
+    display: inline-block;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    color: var(--oxblood);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+  }
   .lineage__list li span {
     font-family: var(--font-mono);
     font-size: 12px;
