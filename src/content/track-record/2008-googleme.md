@@ -2,7 +2,7 @@
 title: "GoogleMe! and the card that sends you to Google"
 year: "2008"
 yearSort: 2008
-order: 4
+order: 5
 pinImplementation: "GoogleMe!, a members-only personal-branding engine operated by Power In Numbers from September 2008. Each member received a verified online bio and a physical GoogleMe! card. The card did one job: send the person holding it to Google to search the member's name. The site's own demo told visitors to go to google.com and type in \"Jay Davis.\""
 mainstreamEmergence: "The tap-to-profile card category, led by NFC business cards and review cards, scaled from 2020 onward. Zappy Cards now sells NFC cards whose only job is to open a business's Google page with a tap, and reports more than 55,000 businesses served."
 evidence: "Web Archive captures of the GoogleMe! site at aboutmeonline.com from September 2008 through February 2011, including the September 2008 launch page, a blog post by Jay Davis, the member roster, and the site footer: \"© 2008-2010 Power In Numbers.\""
@@ -32,6 +32,11 @@ artifacts:
     src: "https://web.archive.org/web/20110202023253/http://www.aboutmeonline.com/"
     dated: "Feb 2, 2011"
     caption: "Late-life capture. The same model, still running into 2011."
+  - kind: link
+    label: "\"WRICO, Inc. Introduces: GoogleMe!\""
+    src: "https://web.archive.org/web/20080920011051/http://www.runsamrun.com/"
+    dated: "Sept 20, 2008"
+    caption: "The launch announced on runsamrun.com, home of the Power In Numbers radio show, the same month GoogleMe! went live: the story pitched it as the link traditional and online marketing had been missing."
   - kind: link
     label: "QAlias press release: \"Control What the Web Says About You\""
     src: "https://www.webwire.com/ViewPressRel.asp?aId=76094"
@@ -69,4 +74,4 @@ GoogleMe! also shows the methodology reading search early. In 2008 most small-bu
 
 ## What the archive lets a reader check
 
-A reader doesn't have to take any of this on trust. Each link in the evidence section opens a dated Web Archive capture of the live site. The September 2008 launch page shows the services and the demo. The blog post shows the founder Googling himself to prove the method. The October 2009 capture shows the member roster a year in, and the February 2011 capture shows the engine still running. The QAlias press release from the same month confirms the partnership from the other side.
+A reader doesn't have to take any of this on trust. Each link in the evidence section opens a dated Web Archive capture of the live site. The September 2008 launch page shows the services and the demo. The blog post shows the founder Googling himself to prove the method. The October 2009 capture shows the member roster a year in, and the February 2011 capture shows the engine still running. The runsamrun.com capture from September 2008 shows the launch being announced on Power In Numbers' own radio-show site, and the QAlias press release from the same month confirms the partnership from the other side.

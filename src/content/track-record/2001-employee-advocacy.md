@@ -5,7 +5,13 @@ yearSort: 2001
 order: 1
 pinImplementation: "Employee-as-marketing model via shared employee discounts. Optimal value extraction from existing resources — turning the workforce into the marketing channel."
 mainstreamEmergence: "\"Employee advocacy\" emerged as a recognized marketing category around 2014, with platforms like Bambu, GaggleAMP, Sociabble, and Smarp."
-evidence: "Internal documentation. Concept seeded as part of the broader CROWD POWERED methodology."
+evidence: "Internal documentation. The model ran as BlackCat Solutions, the Power In Numbers program co-owned by Jay Davis and Maria Flores. A Web Archive capture of power-in-numbers.net from October 2007 names BlackCat Solutions as the senior partner managing the Power In Numbers program."
+artifacts:
+  - kind: link
+    label: "BlackCat Solutions on the Power In Numbers homepage"
+    src: "https://web.archive.org/web/20071012122058/http://www.power-in-numbers.net/"
+    dated: "Oct 12, 2007"
+    caption: "The earliest archived public record of BlackCat Solutions, named as the senior partner in the Power In Numbers general partnership and the manager of the Power In Numbers program. The page does not describe the employee-discount model itself; it shows who ran it."
 foilCompany: "Bambu · GaggleAMP · Sociabble · Smarp"
 foilYear: "2014"
 yearsAhead: "13 years"
@@ -14,6 +20,12 @@ publishedAt: 2026-04-25
 ---
 
 The 2001 entry sits at the head of the timeline because it is the earliest dated implementation of a single, narrow idea: that the workforce already on payroll is, structurally, the most credible marketing channel a business has, and that a discount programme — extended in a particular way — is the instrument that activates it. The implementation predates by thirteen years the moment the same idea was named *employee advocacy* and packaged into a software category.
+
+## Who ran it
+
+The model was taught through **BlackCat Solutions**, the program Jay Davis and Maria Flores ran together. Maria has been Jay's partner in Power In Numbers since 2001. BlackCat worked directly with businesses, showing them how to share employee discounts so the workforce became the marketing channel: cheaper than advertising, and it made each employee worth more to the business.
+
+BlackCat operated as a Power In Numbers initiative. The October 2007 Power In Numbers homepage names BlackCat Solutions as the senior partner in the Power In Numbers general partnership and the manager of the program. That page is the earliest public record of BlackCat so far. It shows who ran the program, not the 2001 date, which still rests on internal documentation.
 
 ## What the implementation was
 
