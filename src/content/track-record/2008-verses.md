@@ -2,7 +2,7 @@
 title: "VerSes — the head-to-head battle format"
 year: "2008"
 yearSort: 2008
-order: 3
+order: 4
 pinImplementation: "VerSes head-to-head artist battle format at Z88-WBKZ (Athens, GA), operating publicly with independent artists. Same format mirrored later as Verzuz."
 mainstreamEmergence: "Verzuz launched March 2020 by Swizz Beatz and Timbaland on Instagram Live during the pandemic — twelve years after PIN's implementation. Verzuz creators have not claimed format originality."
 evidence: "Three YouTube clips from the same VerSes broadcast, presented in their original aired order. Z88online continued the format after the radio station fire."
@@ -27,7 +27,7 @@ artifacts:
     caption: "Third clip from the same broadcast. The same structural pattern Verzuz adopted on Instagram Live twelve years later."
 ---
 
-The VerSes entry sits between the methodological centerpiece (2003) and the consumer-format entries (2009 and 2010–11). The full essay, *The Athens Sessions: How VerSes Anticipated Verzuz by Twelve Years*, will treat the broadcast as a worked application of the framework's *Propel a cause or movement* and *Orchestrate PR over advertising* steps. What follows is the citation-grade summary; the evidence section reproduces the broadcast itself, in three clips, in their original aired order.
+The VerSes entry sits between the methodological centerpiece (2003) and the consumer-format entries that follow it (2008–09), one year after the Run, Sam. Run! broadcasts carried the Go Local campaign to radio. The full essay, *The Athens Sessions: How VerSes Anticipated Verzuz by Twelve Years*, will treat the broadcast as a worked application of the framework's *Propel a cause or movement* and *Orchestrate PR over advertising* steps. What follows is the citation-grade summary; the evidence section reproduces the broadcast itself, in three clips, in their original aired order.
 
 ## What VerSes was
 

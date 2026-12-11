@@ -5,7 +5,18 @@ yearSort: 2001
 order: 1
 pinImplementation: "Employee-as-marketing model via shared employee discounts. Optimal value extraction from existing resources — turning the workforce into the marketing channel."
 mainstreamEmergence: "\"Employee advocacy\" emerged as a recognized marketing category around 2014, with platforms like Bambu, GaggleAMP, Sociabble, and Smarp."
-evidence: "Internal documentation. Concept seeded as part of the broader CROWD POWERED methodology."
+evidence: "Internal documentation. The model ran as BlackCat Solutions, founded by Jay Davis in 1996 and run with Maria Flores, CFO of Power In Numbers since November 2001. Power In Numbers itself began that year as an initiative inside Get Informed International, LLC. The model appears on the public record in October 2004 as Payroll Recovery, one of the Power In Numbers Business Network's listed solutions, and a capture of power-in-numbers.net from October 2007 names BlackCat Solutions as the senior partner managing the Power In Numbers program."
+artifacts:
+  - kind: link
+    label: "Payroll Recovery on the PIN Business Network"
+    src: "https://web.archive.org/web/20041009144254/http://www.get-informed.net/business_solutions.htm"
+    dated: "Oct 9, 2004"
+    caption: "The Power In Numbers (PIN) Business Network's business solutions, led by Payroll Recovery and Reduced Advertising Costs, with \"financial benefits for owners and employees.\" Payroll Recovery is the employee-discount model: employees encouraged to spend their wages inside member businesses, so the payroll comes back as revenue."
+  - kind: link
+    label: "BlackCat Solutions on the Power In Numbers homepage"
+    src: "https://web.archive.org/web/20071012122058/http://www.power-in-numbers.net/"
+    dated: "Oct 12, 2007"
+    caption: "The earliest archived public record of BlackCat Solutions, named as the senior partner in the Power In Numbers general partnership and the manager of the Power In Numbers program. The page does not describe the employee-discount model itself; it shows who ran it."
 foilCompany: "Bambu · GaggleAMP · Sociabble · Smarp"
 foilYear: "2014"
 yearsAhead: "13 years"
@@ -14,6 +25,18 @@ publishedAt: 2026-04-25
 ---
 
 The 2001 entry sits at the head of the timeline because it is the earliest dated implementation of a single, narrow idea: that the workforce already on payroll is, structurally, the most credible marketing channel a business has, and that a discount programme — extended in a particular way — is the instrument that activates it. The implementation predates by thirteen years the moment the same idea was named *employee advocacy* and packaged into a software category.
+
+## Who ran it
+
+The model was taught through **BlackCat Solutions**, which Jay Davis started in 1996. Maria Flores came on board after the two met in 2000, and Jay taught her the Power In Numbers methodology. In 2001 they founded **Get Informed International, LLC** together, and Power In Numbers began as an initiative inside it. It became a separate business once it picked up a following of its own. Maria was CFO of Get Informed from 2001 to 2005, and has been CFO of Power In Numbers since November 2001.
+
+BlackCat was the program the two of them ran together. BlackCat worked directly with businesses, showing them how to share employee discounts so the workforce became the marketing channel: cheaper than advertising, and it made each employee worth more to the business.
+
+BlackCat operated as a Power In Numbers initiative. The October 2007 Power In Numbers homepage names BlackCat Solutions as the senior partner in the Power In Numbers general partnership and the manager of the program. Its footer reads "Copyright 1996-2007," which carries BlackCat's 1996 start into the archived record. That page is the earliest archived record of BlackCat so far. It shows who ran the program. The 2001 start date rests on internal documentation and on the dates Maria Flores lists for her own roles at Get Informed and Power In Numbers.
+
+## On the public record by 2004
+
+The earliest archived description of the model is from October 2004, on the Get Informed website. There it appears as **Payroll Recovery**, the first of the Power In Numbers Business Network's listed solutions, next to **Reduced Advertising Costs** and "financial benefits for owners and employees." Payroll Recovery is the employee-discount model under a business-facing name. Member businesses shared discounts with each other's employees, and employees were encouraged, though never required, to spend their wages inside the network. The payroll a business paid out came back to the network as revenue, and the employees became the marketing channel the business no longer had to buy.
 
 ## What the implementation was
 
