@@ -27,7 +27,7 @@ artifacts:
     caption: "Third clip from the same broadcast. The same structural pattern Verzuz adopted on Instagram Live twelve years later."
 ---
 
-The VerSes entry sits between the methodological centerpiece (2003) and the consumer-format entries that follow it (2008–09), one year after the Run, Sam. Run! broadcasts that opened the Go Local campaign. The full essay, *The Athens Sessions: How VerSes Anticipated Verzuz by Twelve Years*, will treat the broadcast as a worked application of the framework's *Propel a cause or movement* and *Orchestrate PR over advertising* steps. What follows is the citation-grade summary; the evidence section reproduces the broadcast itself, in three clips, in their original aired order.
+The VerSes entry sits between the methodological centerpiece (2003) and the consumer-format entries that follow it (2008–09), one year after the Run, Sam. Run! broadcasts carried the Go Local campaign to radio. The full essay, *The Athens Sessions: How VerSes Anticipated Verzuz by Twelve Years*, will treat the broadcast as a worked application of the framework's *Propel a cause or movement* and *Orchestrate PR over advertising* steps. What follows is the citation-grade summary; the evidence section reproduces the broadcast itself, in three clips, in their original aired order.
 
 ## What VerSes was
 

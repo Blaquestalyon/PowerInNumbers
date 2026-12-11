@@ -1,17 +1,27 @@
 ---
-title: "Run, Sam. Run! and the Go Local movement"
-year: "2007-11"
-yearSort: 2007
+title: "The Go Local movement: from the PIN Business Network to Go Local Magazine"
+year: "2004-11"
+yearSort: 2004
 order: 3
-pinImplementation: "Began in Atlanta in September 2007 as Run, Sam. Run!, a weekly Power In Numbers radio show and podcast built around a Business of the Week segment that steered listeners from big-box chains to locally owned businesses, backed by the Small Business Empowerment Project. Continued as the Go Local Movement, launched in Houston, Texas, with Go Local Magazine — a periodical built CROWD POWERED. Local entrepreneurs were the contributors, advertisers, and editorial subjects. Edition 1 (February 2011) names Power In Numbers explicitly and traces its origin from Mary Leamons's Go Local Advertising company through Khalif Ibere and Kwa Ko-A-Lah to Jay Davis."
+pinImplementation: "On the record by October 2004 as the Power In Numbers (PIN) Business Network, which sold member businesses on Loyal Patronage, Reduced Advertising Costs and a closed loop that kept spending circulating among local businesses. Carried to a radio audience in Atlanta in September 2007 as Run, Sam. Run!, a weekly Power In Numbers radio show and podcast built around a Business of the Week segment that steered listeners from big-box chains to locally owned businesses, backed by the Small Business Empowerment Project. Continued as the Go Local Movement, launched in Houston, Texas, with Go Local Magazine — a periodical built CROWD POWERED. Local entrepreneurs were the contributors, advertisers, and editorial subjects. Edition 1 (February 2011) names Power In Numbers explicitly and traces its origin from Mary Leamons's Go Local Advertising company through Khalif Ibere and Kwa Ko-A-Lah to Jay Davis."
 mainstreamEmergence: "American Express launched Small Business Saturday on November 27, 2010, a shop-local day set between the big-box rush of Black Friday and Cyber Monday. Mainstream \"Buy Local\" / \"Shop Local\" scaled post-2015. Hyperlocal-media platforms — including The International Telegraph — emerged from 2018 onward."
-evidence: "Web Archive captures from fall 2007 of runsamrun.com, the show's podcast page with eight dated episode write-ups, and power-in-numbers.net setting out the Small Business Empowerment Project. Then Go Local Magazine, Volume I, Editions 1 and 2 (February and April 2011) — embedded below in full as a single 64-page primary-source PDF. Editor-in-Chief and Publisher: Jay Davis. Power In Numbers Flagship Company. The masthead lists named editorial roles, contributor email addresses on the power-in-numbers.net domain, and an article (\"What is 'Power In Numbers'?\", Edition 1) that names the methodology and recounts its origin verbatim."
+evidence: "Web Archive captures of get-informed.net from October 2004 showing the PIN Business Network, its local-patronage model and its named principals. Captures from fall 2007 of runsamrun.com, the show's podcast page with eight dated episode write-ups, and power-in-numbers.net setting out the Small Business Empowerment Project. Then Go Local Magazine, Volume I, Editions 1 and 2 (February and April 2011) — embedded below in full as a single 64-page primary-source PDF. Editor-in-Chief and Publisher: Jay Davis. Power In Numbers Flagship Company. The masthead lists named editorial roles, contributor email addresses on the power-in-numbers.net domain, and an article (\"What is 'Power In Numbers'?\", Edition 1) that names the methodology and recounts its origin verbatim."
 foilCompany: "Small Business Saturday (American Express); The International Telegraph and the hyperlocal-media category"
 foilYear: "2010; 2018+"
-yearsAhead: "3 years (Small Business Saturday); ≈11 years (hyperlocal media)"
-summary: "The campaign started in Atlanta in September 2007 as Run, Sam. Run!, a Power In Numbers radio show that made a weekly case for spending with locally owned businesses instead of big-box chains. Go Local was then launched in Houston, Texas in 2010 as a movement and as a periodical. Go Local Magazine made local entrepreneurs the content creators — CROWD POWERED applied to journalism. The first issue, dated February 2011, names the methodology explicitly in its \"What is Power In Numbers?\" article and is published by Power In Numbers Flagship Company under Editor-in-Chief Jay Davis. American Express launched Small Business Saturday three years after the show first aired; mainstream Buy Local / Shop Local scaled post-2015; the hyperlocal-media category — including The International Telegraph — emerged eight years after the Go Local Magazine first ran."
+yearsAhead: "6 years (Small Business Saturday); ≈14 years (hyperlocal media)"
+summary: "The campaign is on the public record by October 2004, when the Power In Numbers Business Network was selling local businesses on loyal patronage and keeping spending local. In September 2007 it went on the air in Atlanta as Run, Sam. Run!, a Power In Numbers radio show that made a weekly case for spending with locally owned businesses instead of big-box chains. Go Local was then launched in Houston, Texas in 2010 as a movement and as a periodical. Go Local Magazine made local entrepreneurs the content creators — CROWD POWERED applied to journalism. The first issue, dated February 2011, names the methodology explicitly in its \"What is Power In Numbers?\" article and is published by Power In Numbers Flagship Company under Editor-in-Chief Jay Davis. American Express launched Small Business Saturday six years after the PIN Business Network first appeared on the record; mainstream Buy Local / Shop Local scaled post-2015; the hyperlocal-media category — including The International Telegraph — emerged eight years after the Go Local Magazine first ran."
 publishedAt: 2026-04-25
 artifacts:
+  - kind: link
+    label: "The PIN Business Network: business solutions"
+    src: "https://web.archive.org/web/20041009144254/http://www.get-informed.net/business_solutions.htm"
+    dated: "Oct 9, 2004"
+    caption: "The Power In Numbers (PIN) Business Network on get-informed.net. Solutions listed: Payroll Recovery, Reduced Advertising Costs, Loyal Patronage and a closed-loop system that keeps spending circulating among member businesses. Copyright 2004."
+  - kind: link
+    label: "The PIN Business Network: contacts"
+    src: "https://web.archive.org/web/20041010154131/http://www.get-informed.net/contacts.htm"
+    dated: "Oct 10, 2004"
+    caption: "Key corporate contacts: Jay J. Davis and S. Maria Flores, with branches in Orlando and Sunrise, Florida."
   - kind: link
     label: "Run, Sam. Run!: the show's homepage"
     src: "https://web.archive.org/web/20071024142132/http://www.runsamrun.com/"
@@ -34,15 +44,19 @@ artifacts:
     caption: "64 pages, full reproduction. Edition 1 (Feb 2011) opens with \"What is 'Power In Numbers'? Introducing the Most Powerful Initiative…EVER.\" Edition 2 (April 2011) leads with \"Houston's Future Legends: Meet Ms. Jade Gold.\" Both editions are published under the imprint Power In Numbers Flagship Company. Masthead names Jay Davis as Editor-in-Chief and Publisher; contributor email addresses appear on the power-in-numbers.net domain (e.g., dwhitfield@power-in-numbers.net, kdspeights@power-in-numbers.net)."
 ---
 
-## Where it started: Run, Sam. Run! (2007)
+## Where it started: the PIN Business Network (2004)
 
-The campaign didn't start in Houston. It started in Atlanta on September 7, 2007, with the premiere of *Run, Sam. Run!*, a weekly Power In Numbers radio show and podcast. The name was the point. The show's homepage billed it as the radio show that had the big boxes, Wal-Mart first among them, running scared. Jay Davis hosted, with Lee Kantor of Atlanta Business Radio producing.
+The campaign didn't start in Houston, and it didn't start on the radio. By October 2004 the Get Informed website carried the **Power In Numbers (PIN) Business Network**, run by Jay Davis and Maria Flores. The network's pitch to small and mid-sized businesses was the go-local model in its first public form: **Loyal Patronage**, **Reduced Advertising Costs**, and a closed loop that kept spending circulating among member businesses instead of leaking out to national chains. The site called the approach Reverse Marketing: shape where customers spend, and the business grows without buying its way in through advertising. Members could also own and run a PIN Network in their own metro area. The same 2004 pages list Payroll Recovery, the employee-discount model logged at the head of this timeline.
+
+## On the air: Run, Sam. Run! (2007)
+
+Three years later the model went on the radio. It aired in Atlanta on September 7, 2007, with the premiere of *Run, Sam. Run!*, a weekly Power In Numbers radio show and podcast. The name was the point. The show's homepage billed it as the radio show that had the big boxes, Wal-Mart first among them, running scared. Jay Davis hosted, with Lee Kantor of Atlanta Business Radio producing.
 
 Every episode carried a **Business of the Week**. Kirbie Speights, the show's field correspondent, found locally owned businesses and the show put them on the air: a bookstore in San Francisco, a hair salon and day spa in Martinez, Georgia, a restaurant, a florist on Piedmont Road in Atlanta. The homepage gave the week's business top billing, with its address and phone number. In one early episode the host polled his own team on where they shopped, and found only one of them using a locally owned business. That was the problem the show existed to fix: where people spend decides which economy grows.
 
 The show was the public face of a strategy. The Power In Numbers homepage from October 2007 lays it out as the **Small Business Empowerment Project**: more than 600 manufacturers, distributors and service providers, some of them Fortune 500 firms, organized to raise the profits of locally owned businesses and the buying power of the people who shop there. The page's slogan was "Strengthening Communities Through Cooperation." Its stated goal was "Big Box Bankruptcy."
 
-Three years later, American Express launched Small Business Saturday on the same premise: a day for shopping local, set against the big-box rush of Black Friday. In 2010, Power In Numbers took the idea to Houston as the Go Local Movement, and in 2011 gave it a print edition.
+In 2010, American Express launched Small Business Saturday on the same premise: a day for shopping local, set against the big-box rush of Black Friday. The same year, Power In Numbers took the idea to Houston as the Go Local Movement, and in 2011 gave it a print edition.
 
 ## From the radio to the magazine
 
