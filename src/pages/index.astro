@@ -139,7 +139,7 @@ const homeSchema = {
 
       <div class="section-head">
         <h2 id="tr-heading" class="section-head__title" data-reveal>
-          Six patterns, each documented before the market named it.
+          Nine patterns, each documented before the market named it.
         </h2>
         <p class="section-head__lede" data-reveal>
           A timeline of category-defining moves implemented by Power In Numbers
@@ -159,7 +159,7 @@ const homeSchema = {
                   vs. {entry.data.foilCompany ?? entry.data.mainstreamEmergence}
                 </span>
                 <span class="tr-row__ahead">
-                  {entry.data.yearsAhead ? `${entry.data.yearsAhead} yrs ahead` : ''}
+                  {entry.data.yearsAhead ? (/ahead/i.test(entry.data.yearsAhead) ? entry.data.yearsAhead : `${entry.data.yearsAhead} ahead`) : ''}
                 </span>
               </a>
             </li>
@@ -169,7 +169,7 @@ const homeSchema = {
         <div class="tr-coming" data-reveal>
           <p class="tr-coming__title">The full timeline is being assembled.</p>
           <p class="tr-coming__body">
-            Six entries &mdash; from the 2001 employee-as-marketing implementation
+            Nine entries &mdash; from the 2001 employee-as-marketing implementation
             (thirteen years before "employee advocacy" entered the lexicon) through
             the 2017 Foundation El Paso venture (six to eight years before VENU's
             2024 listing) &mdash; with primary-source artifacts on each. Coming

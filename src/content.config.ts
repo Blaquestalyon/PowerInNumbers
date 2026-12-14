@@ -35,7 +35,7 @@ const library = defineCollection({
 });
 
 /* ============================================================
-   Track Record — the six historical patterns.
+   Track Record — the nine historical patterns.
    Per deck §03 / §07, each entry pairs PIN's earlier
    implementation with mainstream emergence and primary-source
    evidence. The /track-record page renders a museum-grade

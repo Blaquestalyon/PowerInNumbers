@@ -39,7 +39,7 @@ const next = idx < all.length - 1 ? all[idx + 1] : null;
     headline={entry.data.title}
     lede={entry.data.summary ?? entry.data.pinImplementation}
     metaLeft={entry.data.foilCompany ? `Pattern emerged at scale: ${entry.data.foilCompany}` : ''}
-    metaRight={entry.data.yearsAhead ? `${entry.data.yearsAhead} ahead` : ''}
+    metaRight={entry.data.yearsAhead ? (/ahead/i.test(entry.data.yearsAhead) ? entry.data.yearsAhead : `${entry.data.yearsAhead} ahead`) : ''}
   />
 
   {/* ──────────────────────────────────────────────
@@ -179,7 +179,7 @@ const next = idx < all.length - 1 ? all[idx + 1] : null;
 
         <a href="/track-record" class="next-link">
           <span class="next-link__num">&uarr;</span>
-          <span class="next-link__label">All six instances</span>
+          <span class="next-link__label">All nine instances</span>
         </a>
 
         {next ? (
