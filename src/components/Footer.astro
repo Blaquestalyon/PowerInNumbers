@@ -31,6 +31,18 @@ const year = new Date().getFullYear();
       <span class="site-footer__meta">© {year} Power In Numbers</span>
       <span class="site-footer__meta">All rights reserved</span>
       <span class="site-footer__meta">power-in-numbers.net</span>
+      <a
+        href="https://www.dmca.com/Protection/Status.aspx?ID=da0d8e2c-7655-49cf-a73a-715a66fee52f"
+        title="DMCA.com Protection Status"
+        class="dmca-badge site-footer__dmca"
+      >
+        <img
+          src="https://images.dmca.com/Badges/dmca_protected_sml_120m.png?ID=da0d8e2c-7655-49cf-a73a-715a66fee52f"
+          alt="DMCA.com Protection Status"
+          loading="lazy"
+        />
+      </a>
+      <script is:inline src="https://images.dmca.com/Badges/DMCABadgeHelper.min.js"></script>
     </div>
   </div>
 </footer>
@@ -99,6 +111,17 @@ const year = new Date().getFullYear();
   }
   .site-footer__nav a:hover { color: var(--oxblood); }
 
+  .site-footer__dmca {
+    display: inline-block;
+    align-self: flex-end;
+    margin-top: 12px;
+    font-size: 11px;
+    line-height: 1.3;
+  }
+  .site-footer__dmca img { display: block; }
+  @media (max-width: 860px) {
+    .site-footer__dmca { align-self: flex-start; }
+  }
   .site-footer__meta {
     display: block;
     font-family: var(--font-mono);
